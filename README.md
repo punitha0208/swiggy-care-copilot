@@ -7,12 +7,11 @@ A care-operations system built on synthetic, Swiggy-style data (no real customer
 | Part | Topic | Status |
 | --- | --- | --- |
 | A | Repository, data audit, cleaning, features | done |
-| B | Segments and refund-risk model | code ready: run it to produce the report and models |
-| C | Ticket text classification | code ready: run it to produce the report and models |
-| D | Policy retrieval (RAG) and mock LLM | code ready: run it to produce the report and store |
-| E | Tool-using agent with memory | code ready: run it to produce the report |
-| F | API, batch vs real-time, model card | code ready: run it to produce the log and fill the tables |
-
+| B | Segments and refund-risk model | done |
+| C | Ticket text classification | done |
+| D | Policy retrieval (RAG) and mock LLM | done |
+| E | Tool-using agent with memory | done |
+| F | API, batch vs real-time, model card | done |
 ## Setup
 
 ```bash
@@ -62,13 +61,14 @@ On macOS run `brew install libomp` before installing XGBoost. `python -m src.tra
 ## Repository layout
 
 ```
-README.md  requirements.txt  app.py (Part F)
+README.md  requirements.txt  app.py
 data/raw/        generator output (orders.csv, tickets.csv, policies.md)
-data/processed/  derived files (orders_clean.csv, orders_features.csv, ...)
-src/             data.py, features.py, build_part_a.py, mdutil.py, generate_data.py, ...
-tests/           test_part_a.py
-docs/            data_audit.md, eda_findings.md, (later) modelling_report.md, ...
-models/  prompts/  notebooks/
+data/processed/  derived tables, segments, policy store, metrics summary, batch scores
+src/             all modules for Parts A to F, plus the scripts that run and report on them
+tests/           test_part_a.py to test_part_f.py
+docs/            data_audit, eda_findings, modelling_report, text_report, rag_report, agent_report, api_log
+models/          trained models and model_registry.md
+prompts/         system_prompt.md
 ```
 
 ## Versions used
