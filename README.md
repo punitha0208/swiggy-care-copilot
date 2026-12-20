@@ -48,7 +48,7 @@ python -m src.make_api_log         # Part F: starts the API on localhost, sends 
 python -m src.build_readme         # Part F: fills the results tables below from data/processed/metrics_summary.json
 python -m tests.test_part_f        # Part F acceptance checks
 ```
-Start the API by hand (localhost only; interactive docs at http://127.0.0.1:8000/docs):
+Start the API by hand (localhost only):
 
 ```bash
 uvicorn app:app --host 127.0.0.1 --port 8000
