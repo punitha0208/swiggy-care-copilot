@@ -32,5 +32,33 @@
    "recall": 0.13764510779436157,
    "precision": 0.08321645628798507
   }
+ },
+ "part_c": {
+  "tfidf_macro_f1": 0.9668457287518137,
+  "mlp_macro_f1": 0.9722083191718652,
+  "chosen": "mlp"
+ },
+ "part_d": {
+  "hit": {
+   "semantic sections": {
+    "hit@1": 10,
+    "hit@3": 11,
+    "of": 12
+   },
+   "semantic fixed-size": {
+    "hit@1": 10,
+    "hit@3": 11,
+    "of": 12
+   },
+   "keyword baseline": {
+    "hit@1": 5,
+    "hit@3": 6,
+    "of": 12
+   }
+  },
+  "min_score": 0.29,
+  "in_scope_correct": 8,
+  "wrongly_refused": 2,
+  "out_of_scope_refused": 3
  }
 }
