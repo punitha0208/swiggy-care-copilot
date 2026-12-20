@@ -1,0 +1,1049 @@
+customer_id,segment,segment_name
+C0001,1,Big-ticket regulars
+C0002,1,Big-ticket regulars
+C0003,2,New and occasional
+C0004,2,New and occasional
+C0006,2,New and occasional
+C0010,1,Big-ticket regulars
+C0011,0,Frequent loyalists
+C0012,2,New and occasional
+C0013,1,Big-ticket regulars
+C0014,0,Frequent loyalists
+C0015,2,New and occasional
+C0016,1,Big-ticket regulars
+C0019,0,Frequent loyalists
+C0020,1,Big-ticket regulars
+C0021,2,New and occasional
+C0022,1,Big-ticket regulars
+C0023,2,New and occasional
+C0024,2,New and occasional
+C0025,2,New and occasional
+C0026,0,Frequent loyalists
+C0027,0,Frequent loyalists
+C0028,0,Frequent loyalists
+C0029,1,Big-ticket regulars
+C0030,1,Big-ticket regulars
+C0031,0,Frequent loyalists
+C0032,0,Frequent loyalists
+C0033,2,New and occasional
+C0034,1,Big-ticket regulars
+C0035,0,Frequent loyalists
+C0036,0,Frequent loyalists
+C0037,2,New and occasional
+C0038,2,New and occasional
+C0039,2,New and occasional
+C0040,2,New and occasional
+C0042,0,Frequent loyalists
+C0043,1,Big-ticket regulars
+C0044,2,New and occasional
+C0045,2,New and occasional
+C0046,2,New and occasional
+C0047,0,Frequent loyalists
+C0049,0,Frequent loyalists
+C0050,2,New and occasional
+C0051,2,New and occasional
+C0053,2,New and occasional
+C0054,0,Frequent loyalists
+C0055,1,Big-ticket regulars
+C0056,0,Frequent loyalists
+C0057,2,New and occasional
+C0058,2,New and occasional
+C0059,1,Big-ticket regulars
+C0060,1,Big-ticket regulars
+C0061,2,New and occasional
+C0062,2,New and occasional
+C0063,0,Frequent loyalists
+C0065,0,Frequent loyalists
+C0066,1,Big-ticket regulars
+C0067,0,Frequent loyalists
+C0068,2,New and occasional
+C0069,0,Frequent loyalists
+C0070,1,Big-ticket regulars
+C0071,0,Frequent loyalists
+C0072,1,Big-ticket regulars
+C0073,2,New and occasional
+C0074,1,Big-ticket regulars
+C0075,2,New and occasional
+C0076,2,New and occasional
+C0077,1,Big-ticket regulars
+C0078,2,New and occasional
+C0079,1,Big-ticket regulars
+C0080,0,Frequent loyalists
+C0081,1,Big-ticket regulars
+C0082,2,New and occasional
+C0083,0,Frequent loyalists
+C0084,1,Big-ticket regulars
+C0085,2,New and occasional
+C0086,0,Frequent loyalists
+C0087,0,Frequent loyalists
+C0088,0,Frequent loyalists
+C0089,0,Frequent loyalists
+C0090,0,Frequent loyalists
+C0091,2,New and occasional
+C0092,0,Frequent loyalists
+C0093,0,Frequent loyalists
+C0094,0,Frequent loyalists
+C0095,2,New and occasional
+C0096,0,Frequent loyalists
+C0097,1,Big-ticket regulars
+C0099,0,Frequent loyalists
+C0100,0,Frequent loyalists
+C0101,2,New and occasional
+C0102,0,Frequent loyalists
+C0103,0,Frequent loyalists
+C0105,2,New and occasional
+C0106,0,Frequent loyalists
+C0107,0,Frequent loyalists
+C0108,1,Big-ticket regulars
+C0109,0,Frequent loyalists
+C0110,0,Frequent loyalists
+C0111,1,Big-ticket regulars
+C0112,2,New and occasional
+C0113,1,Big-ticket regulars
+C0115,1,Big-ticket regulars
+C0116,0,Frequent loyalists
+C0117,1,Big-ticket regulars
+C0118,0,Frequent loyalists
+C0119,0,Frequent loyalists
+C0120,2,New and occasional
+C0121,0,Frequent loyalists
+C0122,2,New and occasional
+C0123,0,Frequent loyalists
+C0124,0,Frequent loyalists
+C0125,0,Frequent loyalists
+C0126,2,New and occasional
+C0128,0,Frequent loyalists
+C0129,2,New and occasional
+C0130,1,Big-ticket regulars
+C0131,2,New and occasional
+C0132,0,Frequent loyalists
+C0133,1,Big-ticket regulars
+C0134,1,Big-ticket regulars
+C0135,2,New and occasional
+C0136,2,New and occasional
+C0137,2,New and occasional
+C0138,1,Big-ticket regulars
+C0139,2,New and occasional
+C0141,2,New and occasional
+C0142,2,New and occasional
+C0143,2,New and occasional
+C0144,1,Big-ticket regulars
+C0145,2,New and occasional
+C0146,2,New and occasional
+C0148,0,Frequent loyalists
+C0149,0,Frequent loyalists
+C0150,0,Frequent loyalists
+C0151,2,New and occasional
+C0152,2,New and occasional
+C0153,1,Big-ticket regulars
+C0154,0,Frequent loyalists
+C0155,2,New and occasional
+C0156,2,New and occasional
+C0157,0,Frequent loyalists
+C0158,0,Frequent loyalists
+C0159,0,Frequent loyalists
+C0160,1,Big-ticket regulars
+C0162,0,Frequent loyalists
+C0164,2,New and occasional
+C0165,0,Frequent loyalists
+C0166,0,Frequent loyalists
+C0167,2,New and occasional
+C0168,1,Big-ticket regulars
+C0172,2,New and occasional
+C0173,2,New and occasional
+C0175,0,Frequent loyalists
+C0178,1,Big-ticket regulars
+C0179,0,Frequent loyalists
+C0180,1,Big-ticket regulars
+C0181,0,Frequent loyalists
+C0183,0,Frequent loyalists
+C0184,0,Frequent loyalists
+C0185,2,New and occasional
+C0186,0,Frequent loyalists
+C0187,0,Frequent loyalists
+C0188,2,New and occasional
+C0189,1,Big-ticket regulars
+C0190,1,Big-ticket regulars
+C0191,1,Big-ticket regulars
+C0192,2,New and occasional
+C0194,2,New and occasional
+C0195,0,Frequent loyalists
+C0196,0,Frequent loyalists
+C0198,2,New and occasional
+C0199,2,New and occasional
+C0200,2,New and occasional
+C0201,0,Frequent loyalists
+C0202,0,Frequent loyalists
+C0203,1,Big-ticket regulars
+C0204,0,Frequent loyalists
+C0206,0,Frequent loyalists
+C0207,2,New and occasional
+C0208,1,Big-ticket regulars
+C0212,1,Big-ticket regulars
+C0213,0,Frequent loyalists
+C0214,2,New and occasional
+C0215,0,Frequent loyalists
+C0216,1,Big-ticket regulars
+C0218,0,Frequent loyalists
+C0219,0,Frequent loyalists
+C0220,2,New and occasional
+C0221,1,Big-ticket regulars
+C0222,2,New and occasional
+C0223,2,New and occasional
+C0224,2,New and occasional
+C0225,0,Frequent loyalists
+C0226,0,Frequent loyalists
+C0227,0,Frequent loyalists
+C0229,2,New and occasional
+C0230,2,New and occasional
+C0231,0,Frequent loyalists
+C0232,2,New and occasional
+C0233,0,Frequent loyalists
+C0234,2,New and occasional
+C0236,0,Frequent loyalists
+C0237,0,Frequent loyalists
+C0238,1,Big-ticket regulars
+C0240,0,Frequent loyalists
+C0241,2,New and occasional
+C0242,1,Big-ticket regulars
+C0243,1,Big-ticket regulars
+C0244,1,Big-ticket regulars
+C0245,0,Frequent loyalists
+C0246,1,Big-ticket regulars
+C0247,1,Big-ticket regulars
+C0248,1,Big-ticket regulars
+C0250,0,Frequent loyalists
+C0251,0,Frequent loyalists
+C0252,1,Big-ticket regulars
+C0253,0,Frequent loyalists
+C0255,2,New and occasional
+C0256,2,New and occasional
+C0258,0,Frequent loyalists
+C0259,1,Big-ticket regulars
+C0262,1,Big-ticket regulars
+C0263,2,New and occasional
+C0264,2,New and occasional
+C0265,1,Big-ticket regulars
+C0266,1,Big-ticket regulars
+C0267,0,Frequent loyalists
+C0268,2,New and occasional
+C0269,1,Big-ticket regulars
+C0270,0,Frequent loyalists
+C0271,0,Frequent loyalists
+C0273,0,Frequent loyalists
+C0274,2,New and occasional
+C0276,2,New and occasional
+C0279,2,New and occasional
+C0282,2,New and occasional
+C0283,0,Frequent loyalists
+C0284,2,New and occasional
+C0285,2,New and occasional
+C0288,0,Frequent loyalists
+C0289,2,New and occasional
+C0290,2,New and occasional
+C0291,2,New and occasional
+C0293,1,Big-ticket regulars
+C0294,2,New and occasional
+C0295,1,Big-ticket regulars
+C0296,2,New and occasional
+C0297,0,Frequent loyalists
+C0298,2,New and occasional
+C0299,2,New and occasional
+C0300,2,New and occasional
+C0301,1,Big-ticket regulars
+C0302,0,Frequent loyalists
+C0303,2,New and occasional
+C0304,0,Frequent loyalists
+C0305,1,Big-ticket regulars
+C0306,2,New and occasional
+C0307,2,New and occasional
+C0308,2,New and occasional
+C0309,2,New and occasional
+C0310,0,Frequent loyalists
+C0313,2,New and occasional
+C0314,2,New and occasional
+C0315,2,New and occasional
+C0316,1,Big-ticket regulars
+C0317,2,New and occasional
+C0318,0,Frequent loyalists
+C0319,2,New and occasional
+C0320,2,New and occasional
+C0321,2,New and occasional
+C0322,2,New and occasional
+C0323,0,Frequent loyalists
+C0324,1,Big-ticket regulars
+C0325,2,New and occasional
+C0326,2,New and occasional
+C0327,0,Frequent loyalists
+C0328,1,Big-ticket regulars
+C0329,1,Big-ticket regulars
+C0330,1,Big-ticket regulars
+C0331,0,Frequent loyalists
+C0332,1,Big-ticket regulars
+C0333,0,Frequent loyalists
+C0334,0,Frequent loyalists
+C0335,2,New and occasional
+C0336,2,New and occasional
+C0337,2,New and occasional
+C0338,2,New and occasional
+C0339,1,Big-ticket regulars
+C0340,1,Big-ticket regulars
+C0341,2,New and occasional
+C0342,0,Frequent loyalists
+C0343,2,New and occasional
+C0344,2,New and occasional
+C0345,1,Big-ticket regulars
+C0348,0,Frequent loyalists
+C0349,1,Big-ticket regulars
+C0350,1,Big-ticket regulars
+C0351,2,New and occasional
+C0352,1,Big-ticket regulars
+C0353,1,Big-ticket regulars
+C0354,0,Frequent loyalists
+C0355,0,Frequent loyalists
+C0356,0,Frequent loyalists
+C0357,0,Frequent loyalists
+C0358,1,Big-ticket regulars
+C0359,2,New and occasional
+C0361,0,Frequent loyalists
+C0362,2,New and occasional
+C0363,0,Frequent loyalists
+C0364,2,New and occasional
+C0365,0,Frequent loyalists
+C0366,0,Frequent loyalists
+C0368,2,New and occasional
+C0369,1,Big-ticket regulars
+C0370,1,Big-ticket regulars
+C0371,0,Frequent loyalists
+C0372,2,New and occasional
+C0373,0,Frequent loyalists
+C0374,2,New and occasional
+C0376,0,Frequent loyalists
+C0377,1,Big-ticket regulars
+C0378,2,New and occasional
+C0379,0,Frequent loyalists
+C0380,1,Big-ticket regulars
+C0381,2,New and occasional
+C0382,1,Big-ticket regulars
+C0383,0,Frequent loyalists
+C0384,0,Frequent loyalists
+C0385,2,New and occasional
+C0386,1,Big-ticket regulars
+C0387,2,New and occasional
+C0388,0,Frequent loyalists
+C0389,0,Frequent loyalists
+C0390,0,Frequent loyalists
+C0391,0,Frequent loyalists
+C0392,1,Big-ticket regulars
+C0393,1,Big-ticket regulars
+C0394,1,Big-ticket regulars
+C0395,1,Big-ticket regulars
+C0396,1,Big-ticket regulars
+C0397,2,New and occasional
+C0398,0,Frequent loyalists
+C0399,0,Frequent loyalists
+C0400,2,New and occasional
+C0401,2,New and occasional
+C0403,1,Big-ticket regulars
+C0404,2,New and occasional
+C0406,0,Frequent loyalists
+C0407,2,New and occasional
+C0408,1,Big-ticket regulars
+C0410,0,Frequent loyalists
+C0411,0,Frequent loyalists
+C0412,0,Frequent loyalists
+C0413,2,New and occasional
+C0414,0,Frequent loyalists
+C0415,1,Big-ticket regulars
+C0416,2,New and occasional
+C0417,0,Frequent loyalists
+C0418,1,Big-ticket regulars
+C0419,2,New and occasional
+C0420,0,Frequent loyalists
+C0421,2,New and occasional
+C0422,1,Big-ticket regulars
+C0423,0,Frequent loyalists
+C0424,2,New and occasional
+C0426,1,Big-ticket regulars
+C0427,0,Frequent loyalists
+C0428,1,Big-ticket regulars
+C0430,0,Frequent loyalists
+C0433,2,New and occasional
+C0434,0,Frequent loyalists
+C0435,0,Frequent loyalists
+C0436,2,New and occasional
+C0437,2,New and occasional
+C0438,2,New and occasional
+C0440,2,New and occasional
+C0441,2,New and occasional
+C0442,2,New and occasional
+C0443,0,Frequent loyalists
+C0444,1,Big-ticket regulars
+C0445,0,Frequent loyalists
+C0446,1,Big-ticket regulars
+C0447,2,New and occasional
+C0448,2,New and occasional
+C0449,2,New and occasional
+C0450,0,Frequent loyalists
+C0451,1,Big-ticket regulars
+C0452,1,Big-ticket regulars
+C0453,2,New and occasional
+C0454,1,Big-ticket regulars
+C0455,2,New and occasional
+C0456,0,Frequent loyalists
+C0457,2,New and occasional
+C0458,2,New and occasional
+C0459,0,Frequent loyalists
+C0460,1,Big-ticket regulars
+C0461,1,Big-ticket regulars
+C0462,1,Big-ticket regulars
+C0463,0,Frequent loyalists
+C0464,1,Big-ticket regulars
+C0466,2,New and occasional
+C0467,2,New and occasional
+C0468,0,Frequent loyalists
+C0469,0,Frequent loyalists
+C0471,2,New and occasional
+C0473,0,Frequent loyalists
+C0474,1,Big-ticket regulars
+C0475,1,Big-ticket regulars
+C0476,1,Big-ticket regulars
+C0478,0,Frequent loyalists
+C0479,0,Frequent loyalists
+C0480,0,Frequent loyalists
+C0483,1,Big-ticket regulars
+C0484,0,Frequent loyalists
+C0485,1,Big-ticket regulars
+C0486,0,Frequent loyalists
+C0487,0,Frequent loyalists
+C0488,0,Frequent loyalists
+C0489,2,New and occasional
+C0490,0,Frequent loyalists
+C0491,0,Frequent loyalists
+C0492,0,Frequent loyalists
+C0493,2,New and occasional
+C0494,2,New and occasional
+C0495,1,Big-ticket regulars
+C0498,0,Frequent loyalists
+C0499,0,Frequent loyalists
+C0500,1,Big-ticket regulars
+C0501,1,Big-ticket regulars
+C0502,0,Frequent loyalists
+C0503,0,Frequent loyalists
+C0504,2,New and occasional
+C0506,2,New and occasional
+C0507,1,Big-ticket regulars
+C0508,0,Frequent loyalists
+C0509,0,Frequent loyalists
+C0510,0,Frequent loyalists
+C0511,2,New and occasional
+C0512,0,Frequent loyalists
+C0513,2,New and occasional
+C0514,0,Frequent loyalists
+C0515,0,Frequent loyalists
+C0516,2,New and occasional
+C0517,1,Big-ticket regulars
+C0519,0,Frequent loyalists
+C0520,0,Frequent loyalists
+C0521,2,New and occasional
+C0523,0,Frequent loyalists
+C0524,1,Big-ticket regulars
+C0525,0,Frequent loyalists
+C0526,1,Big-ticket regulars
+C0527,2,New and occasional
+C0528,0,Frequent loyalists
+C0529,1,Big-ticket regulars
+C0530,0,Frequent loyalists
+C0531,0,Frequent loyalists
+C0532,1,Big-ticket regulars
+C0533,1,Big-ticket regulars
+C0534,0,Frequent loyalists
+C0535,2,New and occasional
+C0536,1,Big-ticket regulars
+C0539,0,Frequent loyalists
+C0540,2,New and occasional
+C0541,2,New and occasional
+C0542,1,Big-ticket regulars
+C0543,2,New and occasional
+C0544,2,New and occasional
+C0545,0,Frequent loyalists
+C0546,0,Frequent loyalists
+C0547,0,Frequent loyalists
+C0548,1,Big-ticket regulars
+C0549,2,New and occasional
+C0550,0,Frequent loyalists
+C0551,0,Frequent loyalists
+C0553,2,New and occasional
+C0555,0,Frequent loyalists
+C0556,2,New and occasional
+C0557,1,Big-ticket regulars
+C0558,1,Big-ticket regulars
+C0559,0,Frequent loyalists
+C0560,0,Frequent loyalists
+C0561,2,New and occasional
+C0563,0,Frequent loyalists
+C0564,0,Frequent loyalists
+C0565,2,New and occasional
+C0566,2,New and occasional
+C0567,1,Big-ticket regulars
+C0568,0,Frequent loyalists
+C0569,1,Big-ticket regulars
+C0570,0,Frequent loyalists
+C0571,2,New and occasional
+C0572,0,Frequent loyalists
+C0573,2,New and occasional
+C0574,1,Big-ticket regulars
+C0575,2,New and occasional
+C0576,0,Frequent loyalists
+C0578,2,New and occasional
+C0579,2,New and occasional
+C0580,0,Frequent loyalists
+C0581,0,Frequent loyalists
+C0582,1,Big-ticket regulars
+C0583,2,New and occasional
+C0584,1,Big-ticket regulars
+C0586,2,New and occasional
+C0587,0,Frequent loyalists
+C0588,1,Big-ticket regulars
+C0589,0,Frequent loyalists
+C0590,2,New and occasional
+C0591,0,Frequent loyalists
+C0592,2,New and occasional
+C0593,0,Frequent loyalists
+C0594,0,Frequent loyalists
+C0595,1,Big-ticket regulars
+C0596,1,Big-ticket regulars
+C0597,0,Frequent loyalists
+C0598,1,Big-ticket regulars
+C0599,0,Frequent loyalists
+C0600,1,Big-ticket regulars
+C0601,1,Big-ticket regulars
+C0602,0,Frequent loyalists
+C0603,1,Big-ticket regulars
+C0604,1,Big-ticket regulars
+C0606,0,Frequent loyalists
+C0607,0,Frequent loyalists
+C0608,2,New and occasional
+C0610,0,Frequent loyalists
+C0611,0,Frequent loyalists
+C0612,0,Frequent loyalists
+C0613,0,Frequent loyalists
+C0614,1,Big-ticket regulars
+C0615,0,Frequent loyalists
+C0616,0,Frequent loyalists
+C0617,0,Frequent loyalists
+C0618,0,Frequent loyalists
+C0619,2,New and occasional
+C0620,0,Frequent loyalists
+C0622,2,New and occasional
+C0623,2,New and occasional
+C0624,1,Big-ticket regulars
+C0625,1,Big-ticket regulars
+C0626,1,Big-ticket regulars
+C0627,2,New and occasional
+C0628,0,Frequent loyalists
+C0629,0,Frequent loyalists
+C0630,1,Big-ticket regulars
+C0631,0,Frequent loyalists
+C0633,2,New and occasional
+C0634,1,Big-ticket regulars
+C0635,1,Big-ticket regulars
+C0637,2,New and occasional
+C0638,2,New and occasional
+C0640,2,New and occasional
+C0641,2,New and occasional
+C0642,2,New and occasional
+C0643,1,Big-ticket regulars
+C0644,0,Frequent loyalists
+C0645,0,Frequent loyalists
+C0646,0,Frequent loyalists
+C0647,0,Frequent loyalists
+C0648,1,Big-ticket regulars
+C0649,1,Big-ticket regulars
+C0650,0,Frequent loyalists
+C0651,0,Frequent loyalists
+C0652,2,New and occasional
+C0653,2,New and occasional
+C0654,2,New and occasional
+C0655,2,New and occasional
+C0656,1,Big-ticket regulars
+C0657,0,Frequent loyalists
+C0658,2,New and occasional
+C0659,0,Frequent loyalists
+C0660,2,New and occasional
+C0661,0,Frequent loyalists
+C0662,0,Frequent loyalists
+C0663,2,New and occasional
+C0664,0,Frequent loyalists
+C0666,0,Frequent loyalists
+C0667,0,Frequent loyalists
+C0668,0,Frequent loyalists
+C0671,0,Frequent loyalists
+C0672,0,Frequent loyalists
+C0673,1,Big-ticket regulars
+C0674,0,Frequent loyalists
+C0675,0,Frequent loyalists
+C0676,2,New and occasional
+C0677,2,New and occasional
+C0678,0,Frequent loyalists
+C0679,1,Big-ticket regulars
+C0680,2,New and occasional
+C0681,0,Frequent loyalists
+C0682,1,Big-ticket regulars
+C0683,2,New and occasional
+C0684,2,New and occasional
+C0686,1,Big-ticket regulars
+C0688,2,New and occasional
+C0689,0,Frequent loyalists
+C0690,2,New and occasional
+C0692,2,New and occasional
+C0693,1,Big-ticket regulars
+C0694,1,Big-ticket regulars
+C0695,2,New and occasional
+C0696,2,New and occasional
+C0697,2,New and occasional
+C0698,1,Big-ticket regulars
+C0699,1,Big-ticket regulars
+C0700,2,New and occasional
+C0701,0,Frequent loyalists
+C0702,1,Big-ticket regulars
+C0703,0,Frequent loyalists
+C0704,2,New and occasional
+C0705,0,Frequent loyalists
+C0706,1,Big-ticket regulars
+C0707,0,Frequent loyalists
+C0708,1,Big-ticket regulars
+C0709,0,Frequent loyalists
+C0710,2,New and occasional
+C0711,0,Frequent loyalists
+C0712,2,New and occasional
+C0713,0,Frequent loyalists
+C0714,2,New and occasional
+C0715,2,New and occasional
+C0716,0,Frequent loyalists
+C0717,0,Frequent loyalists
+C0718,2,New and occasional
+C0719,0,Frequent loyalists
+C0721,2,New and occasional
+C0722,0,Frequent loyalists
+C0723,0,Frequent loyalists
+C0724,0,Frequent loyalists
+C0725,2,New and occasional
+C0726,0,Frequent loyalists
+C0727,1,Big-ticket regulars
+C0728,2,New and occasional
+C0729,1,Big-ticket regulars
+C0730,1,Big-ticket regulars
+C0732,2,New and occasional
+C0733,0,Frequent loyalists
+C0734,1,Big-ticket regulars
+C0735,2,New and occasional
+C0736,0,Frequent loyalists
+C0737,0,Frequent loyalists
+C0738,1,Big-ticket regulars
+C0739,2,New and occasional
+C0740,0,Frequent loyalists
+C0741,0,Frequent loyalists
+C0742,0,Frequent loyalists
+C0743,2,New and occasional
+C0744,2,New and occasional
+C0745,2,New and occasional
+C0746,0,Frequent loyalists
+C0747,1,Big-ticket regulars
+C0748,2,New and occasional
+C0749,1,Big-ticket regulars
+C0750,2,New and occasional
+C0751,1,Big-ticket regulars
+C0752,2,New and occasional
+C0753,1,Big-ticket regulars
+C0754,0,Frequent loyalists
+C0755,0,Frequent loyalists
+C0756,1,Big-ticket regulars
+C0757,2,New and occasional
+C0758,1,Big-ticket regulars
+C0759,2,New and occasional
+C0760,1,Big-ticket regulars
+C0761,1,Big-ticket regulars
+C0762,1,Big-ticket regulars
+C0763,1,Big-ticket regulars
+C0765,2,New and occasional
+C0766,0,Frequent loyalists
+C0767,2,New and occasional
+C0768,1,Big-ticket regulars
+C0769,1,Big-ticket regulars
+C0770,2,New and occasional
+C0772,2,New and occasional
+C0773,0,Frequent loyalists
+C0774,0,Frequent loyalists
+C0775,1,Big-ticket regulars
+C0776,0,Frequent loyalists
+C0777,0,Frequent loyalists
+C0778,2,New and occasional
+C0779,0,Frequent loyalists
+C0780,0,Frequent loyalists
+C0781,0,Frequent loyalists
+C0782,1,Big-ticket regulars
+C0783,2,New and occasional
+C0784,0,Frequent loyalists
+C0786,0,Frequent loyalists
+C0787,2,New and occasional
+C0788,0,Frequent loyalists
+C0789,1,Big-ticket regulars
+C0790,0,Frequent loyalists
+C0791,0,Frequent loyalists
+C0792,0,Frequent loyalists
+C0793,0,Frequent loyalists
+C0794,0,Frequent loyalists
+C0795,2,New and occasional
+C0796,1,Big-ticket regulars
+C0797,0,Frequent loyalists
+C0798,0,Frequent loyalists
+C0799,1,Big-ticket regulars
+C0800,2,New and occasional
+C0802,0,Frequent loyalists
+C0803,1,Big-ticket regulars
+C0804,2,New and occasional
+C0805,2,New and occasional
+C0806,0,Frequent loyalists
+C0807,2,New and occasional
+C0809,0,Frequent loyalists
+C0811,1,Big-ticket regulars
+C0812,2,New and occasional
+C0813,0,Frequent loyalists
+C0814,2,New and occasional
+C0815,1,Big-ticket regulars
+C0816,2,New and occasional
+C0817,2,New and occasional
+C0818,1,Big-ticket regulars
+C0819,2,New and occasional
+C0820,1,Big-ticket regulars
+C0821,2,New and occasional
+C0823,2,New and occasional
+C0824,2,New and occasional
+C0825,1,Big-ticket regulars
+C0826,2,New and occasional
+C0828,0,Frequent loyalists
+C0829,0,Frequent loyalists
+C0830,2,New and occasional
+C0831,1,Big-ticket regulars
+C0832,1,Big-ticket regulars
+C0833,0,Frequent loyalists
+C0834,2,New and occasional
+C0837,2,New and occasional
+C0838,0,Frequent loyalists
+C0839,0,Frequent loyalists
+C0840,0,Frequent loyalists
+C0841,2,New and occasional
+C0842,2,New and occasional
+C0843,2,New and occasional
+C0844,0,Frequent loyalists
+C0845,0,Frequent loyalists
+C0846,0,Frequent loyalists
+C0849,1,Big-ticket regulars
+C0850,2,New and occasional
+C0851,0,Frequent loyalists
+C0852,2,New and occasional
+C0853,2,New and occasional
+C0854,1,Big-ticket regulars
+C0855,2,New and occasional
+C0856,2,New and occasional
+C0857,1,Big-ticket regulars
+C0859,1,Big-ticket regulars
+C0860,0,Frequent loyalists
+C0861,0,Frequent loyalists
+C0862,2,New and occasional
+C0863,2,New and occasional
+C0864,0,Frequent loyalists
+C0865,0,Frequent loyalists
+C0866,2,New and occasional
+C0867,2,New and occasional
+C0868,1,Big-ticket regulars
+C0869,2,New and occasional
+C0870,1,Big-ticket regulars
+C0871,0,Frequent loyalists
+C0872,0,Frequent loyalists
+C0873,1,Big-ticket regulars
+C0874,0,Frequent loyalists
+C0876,2,New and occasional
+C0877,1,Big-ticket regulars
+C0878,1,Big-ticket regulars
+C0879,2,New and occasional
+C0881,2,New and occasional
+C0882,0,Frequent loyalists
+C0883,1,Big-ticket regulars
+C0884,0,Frequent loyalists
+C0885,1,Big-ticket regulars
+C0886,1,Big-ticket regulars
+C0888,0,Frequent loyalists
+C0889,1,Big-ticket regulars
+C0890,0,Frequent loyalists
+C0892,2,New and occasional
+C0893,1,Big-ticket regulars
+C0894,2,New and occasional
+C0895,2,New and occasional
+C0897,0,Frequent loyalists
+C0898,2,New and occasional
+C0899,0,Frequent loyalists
+C0900,2,New and occasional
+C0901,1,Big-ticket regulars
+C0902,0,Frequent loyalists
+C0904,1,Big-ticket regulars
+C0905,2,New and occasional
+C0906,1,Big-ticket regulars
+C0907,2,New and occasional
+C0908,0,Frequent loyalists
+C0910,1,Big-ticket regulars
+C0911,0,Frequent loyalists
+C0912,2,New and occasional
+C0913,1,Big-ticket regulars
+C0914,1,Big-ticket regulars
+C0915,0,Frequent loyalists
+C0917,0,Frequent loyalists
+C0918,0,Frequent loyalists
+C0919,2,New and occasional
+C0920,0,Frequent loyalists
+C0921,0,Frequent loyalists
+C0922,2,New and occasional
+C0923,0,Frequent loyalists
+C0924,0,Frequent loyalists
+C0925,1,Big-ticket regulars
+C0926,1,Big-ticket regulars
+C0927,0,Frequent loyalists
+C0928,0,Frequent loyalists
+C0929,0,Frequent loyalists
+C0930,2,New and occasional
+C0931,0,Frequent loyalists
+C0932,2,New and occasional
+C0935,0,Frequent loyalists
+C0936,0,Frequent loyalists
+C0937,2,New and occasional
+C0938,1,Big-ticket regulars
+C0939,0,Frequent loyalists
+C0940,2,New and occasional
+C0942,1,Big-ticket regulars
+C0943,0,Frequent loyalists
+C0944,2,New and occasional
+C0945,0,Frequent loyalists
+C0946,2,New and occasional
+C0947,0,Frequent loyalists
+C0948,0,Frequent loyalists
+C0949,1,Big-ticket regulars
+C0950,0,Frequent loyalists
+C0951,0,Frequent loyalists
+C0952,1,Big-ticket regulars
+C0953,2,New and occasional
+C0954,2,New and occasional
+C0955,1,Big-ticket regulars
+C0956,2,New and occasional
+C0957,0,Frequent loyalists
+C0958,2,New and occasional
+C0959,0,Frequent loyalists
+C0960,2,New and occasional
+C0961,0,Frequent loyalists
+C0962,1,Big-ticket regulars
+C0963,0,Frequent loyalists
+C0966,0,Frequent loyalists
+C0967,0,Frequent loyalists
+C0968,2,New and occasional
+C0969,2,New and occasional
+C0970,2,New and occasional
+C0972,2,New and occasional
+C0973,1,Big-ticket regulars
+C0974,2,New and occasional
+C0975,2,New and occasional
+C0976,2,New and occasional
+C0977,0,Frequent loyalists
+C0978,2,New and occasional
+C0979,2,New and occasional
+C0980,0,Frequent loyalists
+C0981,0,Frequent loyalists
+C0982,0,Frequent loyalists
+C0983,2,New and occasional
+C0984,1,Big-ticket regulars
+C0985,0,Frequent loyalists
+C0987,2,New and occasional
+C0988,2,New and occasional
+C0989,0,Frequent loyalists
+C0990,2,New and occasional
+C0991,1,Big-ticket regulars
+C0992,0,Frequent loyalists
+C0993,0,Frequent loyalists
+C0994,0,Frequent loyalists
+C0995,2,New and occasional
+C0996,2,New and occasional
+C0997,0,Frequent loyalists
+C0998,0,Frequent loyalists
+C0999,1,Big-ticket regulars
+C1000,0,Frequent loyalists
+C1002,1,Big-ticket regulars
+C1003,0,Frequent loyalists
+C1004,2,New and occasional
+C1005,0,Frequent loyalists
+C1006,2,New and occasional
+C1007,2,New and occasional
+C1008,1,Big-ticket regulars
+C1009,0,Frequent loyalists
+C1010,0,Frequent loyalists
+C1011,1,Big-ticket regulars
+C1014,0,Frequent loyalists
+C1015,0,Frequent loyalists
+C1016,2,New and occasional
+C1017,0,Frequent loyalists
+C1018,0,Frequent loyalists
+C1019,0,Frequent loyalists
+C1020,2,New and occasional
+C1021,1,Big-ticket regulars
+C1022,1,Big-ticket regulars
+C1023,0,Frequent loyalists
+C1024,2,New and occasional
+C1025,1,Big-ticket regulars
+C1027,1,Big-ticket regulars
+C1028,1,Big-ticket regulars
+C1030,1,Big-ticket regulars
+C1031,1,Big-ticket regulars
+C1033,0,Frequent loyalists
+C1034,2,New and occasional
+C1035,0,Frequent loyalists
+C1036,2,New and occasional
+C1038,0,Frequent loyalists
+C1039,0,Frequent loyalists
+C1040,2,New and occasional
+C1041,0,Frequent loyalists
+C1043,2,New and occasional
+C1044,0,Frequent loyalists
+C1045,1,Big-ticket regulars
+C1046,2,New and occasional
+C1047,0,Frequent loyalists
+C1048,0,Frequent loyalists
+C1049,0,Frequent loyalists
+C1050,0,Frequent loyalists
+C1051,2,New and occasional
+C1052,2,New and occasional
+C1053,0,Frequent loyalists
+C1054,0,Frequent loyalists
+C1056,1,Big-ticket regulars
+C1058,0,Frequent loyalists
+C1059,1,Big-ticket regulars
+C1061,2,New and occasional
+C1062,1,Big-ticket regulars
+C1063,1,Big-ticket regulars
+C1064,0,Frequent loyalists
+C1065,2,New and occasional
+C1066,0,Frequent loyalists
+C1067,1,Big-ticket regulars
+C1068,2,New and occasional
+C1069,0,Frequent loyalists
+C1070,0,Frequent loyalists
+C1071,1,Big-ticket regulars
+C1072,2,New and occasional
+C1074,0,Frequent loyalists
+C1075,2,New and occasional
+C1076,1,Big-ticket regulars
+C1077,1,Big-ticket regulars
+C1078,0,Frequent loyalists
+C1079,1,Big-ticket regulars
+C1080,0,Frequent loyalists
+C1082,0,Frequent loyalists
+C1083,1,Big-ticket regulars
+C1084,0,Frequent loyalists
+C1085,1,Big-ticket regulars
+C1086,0,Frequent loyalists
+C1087,2,New and occasional
+C1088,1,Big-ticket regulars
+C1089,2,New and occasional
+C1090,2,New and occasional
+C1091,2,New and occasional
+C1092,2,New and occasional
+C1093,1,Big-ticket regulars
+C1094,0,Frequent loyalists
+C1095,0,Frequent loyalists
+C1096,0,Frequent loyalists
+C1097,1,Big-ticket regulars
+C1098,0,Frequent loyalists
+C1101,2,New and occasional
+C1102,0,Frequent loyalists
+C1103,1,Big-ticket regulars
+C1104,1,Big-ticket regulars
+C1105,2,New and occasional
+C1106,2,New and occasional
+C1107,2,New and occasional
+C1110,2,New and occasional
+C1111,1,Big-ticket regulars
+C1113,0,Frequent loyalists
+C1114,0,Frequent loyalists
+C1115,0,Frequent loyalists
+C1116,0,Frequent loyalists
+C1118,1,Big-ticket regulars
+C1119,2,New and occasional
+C1120,0,Frequent loyalists
+C1121,0,Frequent loyalists
+C1122,2,New and occasional
+C1123,1,Big-ticket regulars
+C1124,1,Big-ticket regulars
+C1125,2,New and occasional
+C1126,0,Frequent loyalists
+C1127,0,Frequent loyalists
+C1128,2,New and occasional
+C1129,2,New and occasional
+C1131,1,Big-ticket regulars
+C1132,0,Frequent loyalists
+C1134,0,Frequent loyalists
+C1135,0,Frequent loyalists
+C1138,0,Frequent loyalists
+C1139,2,New and occasional
+C1140,0,Frequent loyalists
+C1141,2,New and occasional
+C1142,1,Big-ticket regulars
+C1143,0,Frequent loyalists
+C1144,2,New and occasional
+C1145,0,Frequent loyalists
+C1146,2,New and occasional
+C1147,0,Frequent loyalists
+C1148,2,New and occasional
+C1149,2,New and occasional
+C1151,1,Big-ticket regulars
+C1152,0,Frequent loyalists
+C1153,0,Frequent loyalists
+C1154,0,Frequent loyalists
+C1155,0,Frequent loyalists
+C1156,0,Frequent loyalists
+C1157,0,Frequent loyalists
+C1159,1,Big-ticket regulars
+C1160,2,New and occasional
+C1161,1,Big-ticket regulars
+C1162,1,Big-ticket regulars
+C1163,2,New and occasional
+C1164,1,Big-ticket regulars
+C1165,1,Big-ticket regulars
+C1166,0,Frequent loyalists
+C1167,2,New and occasional
+C1168,1,Big-ticket regulars
+C1170,2,New and occasional
+C1171,0,Frequent loyalists
+C1172,2,New and occasional
+C1173,2,New and occasional
+C1174,2,New and occasional
+C1177,2,New and occasional
+C1178,1,Big-ticket regulars
+C1179,2,New and occasional
+C1180,2,New and occasional
+C1181,0,Frequent loyalists
+C1182,2,New and occasional
+C1183,0,Frequent loyalists
+C1184,1,Big-ticket regulars
+C1185,1,Big-ticket regulars
+C1186,2,New and occasional
+C1187,0,Frequent loyalists
+C1188,1,Big-ticket regulars
+C1189,2,New and occasional
+C1190,0,Frequent loyalists
+C1191,0,Frequent loyalists
+C1192,1,Big-ticket regulars
+C1193,1,Big-ticket regulars
+C1194,1,Big-ticket regulars
+C1195,2,New and occasional
+C1196,2,New and occasional
+C1197,1,Big-ticket regulars
+C1198,1,Big-ticket regulars
+C1199,0,Frequent loyalists
+C1200,2,New and occasional
