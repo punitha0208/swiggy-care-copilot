@@ -82,7 +82,19 @@ models/  prompts/  notebooks/
 All numbers are copied from the run's own reports by `python -m src.build_readme` (source: `data/processed/metrics_summary.json`; details in `docs/modelling_report.md`, `docs/text_report.md`, `docs/rag_report.md`).
 
 <!-- RESULTS:START -->
-(run `python -m src.build_readme` after the training and evaluation scripts)
+| Part | Model / method | Metric | Value |
+| --- | --- | --- | --- |
+| B | Refund-risk champion: XGBoost (tuned) (v2) | test ROC AUC | 0.7986 |
+| B | same, threshold 0.5 | precision / recall / F1 | 0.9474 / 0.2118 / 0.3462 |
+| B | same, RISK_THRESHOLD = 0.2 | precision / recall / F1 | 0.3800 / 0.4471 / 0.4108 |
+| B | same, cross-validated | ROC AUC (5-fold, training part) | 0.7752 |
+| C | Ticket classifier 1: TF-IDF + logistic regression | test macro-F1 | 0.9668 |
+| C | Ticket classifier 2: MiniLM embeddings + PyTorch network | test macro-F1 | 0.9722 |
+| C | Classifier used for routing | - | mlp |
+| D | Retrieval: semantic sections | hit@1 / hit@3 (of 12) | 10/12 (83.3%) / 11/12 (91.7%) |
+| D | Retrieval: semantic fixed-size | hit@1 / hit@3 (of 12) | 10/12 (83.3%) / 11/12 (91.7%) |
+| D | Retrieval: keyword baseline | hit@1 / hit@3 (of 12) | 5/12 (41.7%) / 6/12 (50.0%) |
+| D | Hallucination check, MIN_SCORE = 0.29 | correct policy / wrongly refused / out-of-scope refused | 8/12 / 2/12 / 3/3 |
 <!-- RESULTS:END -->
 
 ## Model card
@@ -92,13 +104,18 @@ All numbers are copied from the run's own reports by `python -m src.build_readme
 **Data.** Everything is **synthetic**, produced by `src/generate_data.py` with a fixed seed (4,000 unique orders from 1,048 customers, 900 tickets, 12 policies). It imitates the structure of a food-delivery care operation; it is not Swiggy data and contains no real customer information.
 
 **Metrics.** <!-- METRICS:START -->
-(filled by `python -m src.build_readme`)
+Champion (v2, XGBoost (tuned)): test ROC AUC 0.7986; at RISK_THRESHOLD 0.2: precision 0.3800, recall 0.4471, F1 0.4108; test-set cost INR 6570 (false positive INR 15, false negative INR 120).
 <!-- METRICS:END -->
 
 **Fairness findings (city tier, test set).**
 
 <!-- FAIRNESS:START -->
-(filled by `python -m src.build_readme`)
+| city_tier | n_test | positives | share_predicted_risky | recall | precision |
+| --- | --- | --- | --- | --- | --- |
+| Metro | 634 | 67 | 0.1088 | 0.4179 | 0.4058 |
+| Tier-2 | 166 | 18 | 0.1867 | 0.5556 | 0.3226 |
+
+Absolute gaps (Metro vs Tier-2): share flagged 0.0779, recall 0.1376, precision 0.0832. Tier-2 has only 18 positive test orders, so these gaps are indicative only; the judgement on each gap and the proposed mitigation are in `docs/modelling_report.md` section 8.
 <!-- FAIRNESS:END -->
 
 **Known limitations.**
