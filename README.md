@@ -73,8 +73,8 @@ models/  prompts/  notebooks/
 
 ## Versions used
 
-- Python: 3.12.3 (replace with `python --version` on your machine)
-- NumPy 2.5.4, pandas 3.0.6 (replace with `pip freeze` output if different)
+Python: 3.14.3.
+numpy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1, xgboost 3.4.1, torch 2.16.0, sentence-transformers 6.3.0, fastapi 0.168.3, uvicorn 0.58.0.
 - Row counts match the brief: raw 4,080 x 21, 80 duplicates, 4,000 clean rows, 427 refunds (10.675 percent).
 
 ## Results summary
