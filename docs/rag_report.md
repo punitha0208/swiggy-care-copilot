@@ -52,16 +52,16 @@ Top-1 result of each method for every question (score = cosine similarity, or nu
 
 Keyword baseline fails where semantic retrieval succeeds (vocabulary gaps; refine each phrase in your own words after reading the questions):
 
-- Q2 (P02): keyword top-1 was P05; query words missing from P02: ['account', 'bank', 'cancelling', 'long', 'money']. Gap: the customer's wording and the handbook's wording differ (word forms or synonyms) although the meaning is the same.
-- Q3 (P03): keyword top-1 was nothing; query words missing from P03: ['forgot', 'include', 'raita']. Gap: the customer's wording and the handbook's wording differ (word forms or synonyms) although the meaning is the same.
-- Q5 (P05): keyword top-1 was P02; query words missing from P05: ['debited', 'did', 'upi']. Gap: the customer's wording and the handbook's wording differ (word forms or synonyms) although the meaning is the same.
-- Q6 (P06): keyword top-1 was P01; query words missing from P06: ['order', 'pay', 'rupee']. Gap: the customer's wording and the handbook's wording differ (word forms or synonyms) although the meaning is the same.
-- Q8 (P08): keyword top-1 was nothing; query words missing from P08: ['coupons', 'use']. Gap: the customer's wording and the handbook's wording differ (word forms or synonyms) although the meaning is the same.
+- Q2 (P02): keyword top-1 was P05. The customer says "money back in my bank account after cancelling" but the handbook says "refunds go back to the original payment method", so the key words do not match; P05 won only because it also contains the word "money".
+- Q3 (P03): keyword search found nothing. The customer says "forgot to include my raita" but the handbook says "missing or incorrect item", so there is no shared word at all.
+- Q5 (P05): keyword top-1 was P02. The customer says "debited from my UPI ... did not go through" but the handbook says "deducted ... not confirmed"; P02 won because it is the only policy that contains the word "UPI".
+- Q6 (P06): keyword top-1 was P01. The customer says "pay by cash" and "rupee" but the handbook says "paid online" and "INR", so word forms and the currency name do not match; P01 matched on the word "order".
+- Q8 (P08): keyword search found nothing. The customer says "use two coupons" but the handbook says "only one promo code can be applied", so "coupons" and "promo code" never match.
 
 Semantic retrieval (section chunks) fails:
 
-- Q1 (P01): semantic top-1 was P04 (0.383); correct policy at rank 3. Likely reason: the question's wording is closer to the other policy's vocabulary than to P01.
-- Q12 (P12): semantic top-1 was P03 (0.316); correct policy not in the top 3. Likely reason: the question's wording is closer to the other policy's vocabulary than to P12.
+- Q1 (P01): semantic top-1 was P04 (0.383); P01 was at rank 3. The question says "food reached after an hour", and "food" and "hour" also appear in the food-quality policy (P04), while P01 uses "promised ETA", "30 minutes" and "wallet credit" and the question never says "late".
+- Q12 (P12): semantic top-1 was P03 (0.316); P12 was not in the top 3. The question never uses the handbook's words "escalated", "unresolved" or "senior care executive", and "issue" pulls it towards the missing-or-wrong-items policy; all the scores are low, so there is no strong match.
 
 ## 4. Prompt, mock LLM and hallucination check
 
